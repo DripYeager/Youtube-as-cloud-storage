@@ -1,0 +1,4 @@
+numpy>=1.24.0
+av>=11.0.0
+xxhash>=3.4.1
+reedsolo>=1.7.0
